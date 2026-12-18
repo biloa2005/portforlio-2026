@@ -93,6 +93,31 @@ export default function FeaturedProjects() {
       icon: Calendar,
       showPreviewButton: false, // Retiré
     },
+    {
+  title: "Terrea",
+  category: "Marketplace Agricole",
+  description:
+    "Plateforme agricole mettant en relation les agriculteurs et les utilisateurs. Elle propose un catalogue de produits agricoles, une messagerie intégrée, un assistant chatbot, un système d'avis et de signalements ainsi qu'un suivi financier des activités.",
+  images: [
+    "/terrea/img01.png",
+    "/terrea/img02.png",
+    "/terrea/img03.png",
+    "/terrea/img04.png",
+  ],
+  tags: [
+    "Next.js",
+    "TypeScript",
+    "Express.js",
+    "PostgreSQL",
+    "Prisma",
+    "Cloudinary",
+    "Docker",
+  ],
+  link: "https://terrea-eight.vercel.app/app",
+  github: "#",
+  icon: Layers,
+  showPreviewButton: true,
+},
   ];
 
   return (

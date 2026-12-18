@@ -4,10 +4,11 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { Sparkles, ExternalLink, Layers, ShieldCheck, Calendar, X, ChevronLeft, ChevronRight } from "lucide-react";
+import { Sparkles, ExternalLink, X, ChevronLeft, ChevronRight } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Pagination, EffectFade, Navigation } from "swiper/modules";
+import { projects } from "../../data/projects";
 
 // Import des styles de Swiper
 import "swiper/css";
@@ -49,76 +50,6 @@ export default function FeaturedProjects() {
     setActiveProjectTitle(title);
     setModalOpen(true);
   };
-
-  const projects = [
-    {
-      title: "Pacific City Hotel",
-      category: "Site Web & Réservation",
-      description: "Plateforme web hôtelière haut de gamme intégrant des sections dynamiques, des curseurs interactifs et une interface utilisateur immersive.",
-      images: [
-        "/pacific/4.webp",
-        "/pacific/1.webp",
-      ],
-      tags: ["Next.js", "TypeScript", "Tailwind CSS", "DaisyUI", "Swiper"],
-      link: "#", // Possède un lien de prévisualisation
-      github: "#",
-      icon: Layers,
-      showPreviewButton: true,
-    },
-    {
-      title: "EduManage Pro",
-      category: "Système de Gestion Scolaire",
-      description: "Application complète gérant les étudiants, professeurs, et enseignants avec 3 niveaux d'accès (Admin, Enseignant, Étudiant), emplois du temps et relevés de notes.",
-      images: [
-        "/ecole/accueil etudiant.webp",
-        "/ecole/accueil enseignant.webp"
-      ],
-      tags: ["Java", "HTML", "CSS", "Gestion des notes", "Emploi du temps"],
-      link: "#",
-      github: "#",
-      icon: ShieldCheck,
-      showPreviewButton: false, // Retiré
-    },
-    {
-      title: "e-Civil Mairie (Actes de Naissance)",
-      category: "Digitalisation Administrative",
-      description: "Projet de numérisation du processus de demande et de suivi des actes de naissance, offrant une interface frontend réactive et un backend robuste.",
-      images: [
-        "/mairie/Captureg.webp",
-        "/mairie/photo.webp"
-      ],
-      tags: ["React", "TypeScript", "Express.js", "Node.js"],
-      link: "#",
-      github: "#",
-      icon: Calendar,
-      showPreviewButton: false, // Retiré
-    },
-    {
-  title: "Terrea",
-  category: "Marketplace Agricole",
-  description:
-    "Plateforme agricole mettant en relation les agriculteurs et les utilisateurs. Elle propose un catalogue de produits agricoles, une messagerie intégrée, un assistant chatbot, un système d'avis et de signalements ainsi qu'un suivi financier des activités.",
-  images: [
-    "/terrea/img01.png",
-    "/terrea/img02.png",
-    "/terrea/img03.png",
-    "/terrea/img04.png",
-  ],
-  tags: [
-    "Next.js",
-    "TypeScript",
-    "Express.js",
-    "PostgreSQL",
-    "Prisma",
-    "Cloudinary",
-    "Docker",
-  ],
-  link: "https://terrea-eight.vercel.app/app",
-  github: "#",
-  icon: Layers,
-  showPreviewButton: true,
-},
-  ];
 
   return (
     <section id="projets" className="relative bg-zinc-950 py-24 text-zinc-100 overflow-hidden">
